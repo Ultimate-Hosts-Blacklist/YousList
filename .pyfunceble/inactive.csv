@@ -1,15 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-mp.mmnneo.com,AVAILABILITY,domains.list,2026-11-30 23:58:31.422777+00:00
-na.mmnneo.com,AVAILABILITY,domains.list,2026-11-30 23:58:34.394591+00:00
-op.mmnneo.com,AVAILABILITY,domains.list,2026-11-30 23:58:36.883579+00:00
-tl.mmnneo.com,AVAILABILITY,domains.list,2026-11-30 23:58:38.473894+00:00
-yads.yahoo.co.jp,AVAILABILITY,domains.list,2026-11-30 23:58:39.386506+00:00
-imp.valuepotion.com,AVAILABILITY,domains.list,2026-11-30 23:58:49.458391+00:00
-sosa.semanticrep.com,AVAILABILITY,domains.list,2026-11-30 23:58:49.676692+00:00
-onshowit.com,AVAILABILITY,domains.list,2026-11-30 23:58:49.859456+00:00
-jsc.marketgid.com,AVAILABILITY,domains.list,2026-11-30 23:58:50.115795+00:00
-brightonclick.com,AVAILABILITY,domains.list,2026-11-30 23:58:50.325087+00:00
-a.t.webtracker.jp,AVAILABILITY,domains.list,2026-11-30 23:59:03.951104+00:00
 ads.realclick.co.kr,AVAILABILITY,domains.list,2026-11-30 23:59:04.916070+00:00
 ads.mangouni.com,AVAILABILITY,domains.list,2026-11-30 23:59:05.113331+00:00
 adserver.uniqube.tv,AVAILABILITY,domains.list,2026-11-30 23:59:05.288141+00:00
@@ -265,3 +254,15 @@ realdsp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-01 00:05:31.774268+00:
 ssp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-01 00:05:32.437192+00:00
 ad.api.stax.kr,AVAILABILITY,domains.list,2026-12-01 00:05:33.419461+00:00
 mycdn.co,AVAILABILITY,domains.list,2026-12-01 00:05:33.891684+00:00
+config.ad-brix.com,AVAILABILITY,domains.list,2026-12-02 08:29:23.436825+00:00
+mp.mmnneo.com,AVAILABILITY,domains.list,2026-12-02 08:41:53.039424+00:00
+na.mmnneo.com,AVAILABILITY,domains.list,2026-12-02 08:41:56.200104+00:00
+op.mmnneo.com,AVAILABILITY,domains.list,2026-12-02 08:41:58.551354+00:00
+tl.mmnneo.com,AVAILABILITY,domains.list,2026-12-02 08:41:59.588906+00:00
+yads.yahoo.co.jp,AVAILABILITY,domains.list,2026-12-02 08:42:00.199330+00:00
+imp.valuepotion.com,AVAILABILITY,domains.list,2026-12-02 08:42:11.257996+00:00
+sosa.semanticrep.com,AVAILABILITY,domains.list,2026-12-02 08:42:11.501740+00:00
+onshowit.com,AVAILABILITY,domains.list,2026-12-02 08:42:11.762976+00:00
+jsc.marketgid.com,AVAILABILITY,domains.list,2026-12-02 08:42:12.061455+00:00
+brightonclick.com,AVAILABILITY,domains.list,2026-12-02 08:42:12.344751+00:00
+a.t.webtracker.jp,AVAILABILITY,domains.list,2026-12-02 08:42:26.486965+00:00
