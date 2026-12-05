@@ -1,6 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-config.ad-brix.com,AVAILABILITY,domains.list,2026-12-04 07:09:33.090730+00:00
-mp.mmnneo.com,AVAILABILITY,domains.list,2026-12-04 07:09:36.403938+00:00
 na.mmnneo.com,AVAILABILITY,domains.list,2026-12-04 07:09:36.909690+00:00
 op.mmnneo.com,AVAILABILITY,domains.list,2026-12-04 07:09:38.082169+00:00
 tl.mmnneo.com,AVAILABILITY,domains.list,2026-12-04 07:09:39.696872+00:00
@@ -266,3 +264,5 @@ realdsp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-04 07:15:02.923890+00:
 ssp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-04 07:15:03.080720+00:00
 ad.api.stax.kr,AVAILABILITY,domains.list,2026-12-04 07:15:03.861860+00:00
 mycdn.co,AVAILABILITY,domains.list,2026-12-04 07:15:04.098726+00:00
+config.ad-brix.com,AVAILABILITY,domains.list,2026-12-05 08:10:33.105562+00:00
+mp.mmnneo.com,AVAILABILITY,domains.list,2026-12-05 08:10:46.022438+00:00
