@@ -1,8 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-config.ad-brix.com,AVAILABILITY,domains.list,2026-12-07 12:12:19.497600+00:00
-mp.mmnneo.com,AVAILABILITY,domains.list,2026-12-07 12:12:22.177336+00:00
-na.mmnneo.com,AVAILABILITY,domains.list,2026-12-07 12:12:25.519859+00:00
-op.mmnneo.com,AVAILABILITY,domains.list,2026-12-07 12:12:27.351949+00:00
 tl.mmnneo.com,AVAILABILITY,domains.list,2026-12-07 12:12:30.990317+00:00
 yads.yahoo.co.jp,AVAILABILITY,domains.list,2026-12-07 12:12:32.282780+00:00
 imp.valuepotion.com,AVAILABILITY,domains.list,2026-12-07 12:12:40.923488+00:00
@@ -267,3 +263,8 @@ ssp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-07 12:21:15.066114+00:00
 ad.api.stax.kr,AVAILABILITY,domains.list,2026-12-07 12:21:20.906047+00:00
 mycdn.co,AVAILABILITY,domains.list,2026-12-07 12:21:25.528894+00:00
 as.dc.impact-ad.jp,AVAILABILITY,domains.list,2026-12-08 13:35:56.760749+00:00
+scripts.chitika.net,AVAILABILITY,domains.list,2026-12-08 13:49:55.242184+00:00
+config.ad-brix.com,AVAILABILITY,domains.list,2026-12-08 13:57:50.903026+00:00
+mp.mmnneo.com,AVAILABILITY,domains.list,2026-12-08 13:57:53.102985+00:00
+na.mmnneo.com,AVAILABILITY,domains.list,2026-12-08 13:58:06.617627+00:00
+op.mmnneo.com,AVAILABILITY,domains.list,2026-12-08 13:58:15.961548+00:00
