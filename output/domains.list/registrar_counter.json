@@ -1,22 +1,36 @@
 {
     "counter": {
+        "Dotname Korea Corp(http://www.dotname.co.kr)": 2,
+        "Dynadot, LLC": 2,
         "GMO Internet, Inc. d/b/a Onamae.com": 2,
-        "Gabia, Inc.(http://www.gabia.co.kr)": 10,
+        "Gabia, Inc.": 2,
+        "Gabia, Inc.(http://www.gabia.co.kr)": 14,
         "Gandi SAS": 2,
         "GoDaddy.com, LLC": 2,
         "Hosting Concepts B.V. d/b/a Openprovider": 2,
-        "Megazone(http://HOSTING.KR)": 6,
-        "URL Solutions, Inc.": 2,
-        "total": 26
+        "Inames Co., Ltd.(http://www.inames.co.kr)": 4,
+        "MarkMonitor, Inc.": 2,
+        "Megazone(http://HOSTING.KR)": 8,
+        "Name.com, Inc.": 2,
+        "RU-CENTER-RU": 2,
+        "URL Solutions, Inc.": 4,
+        "total": 50
     },
     "percentage": {
-        "GMO Internet, Inc. d/b/a Onamae.com": 7.6923076923076925,
-        "Gabia, Inc.(http://www.gabia.co.kr)": 38.46153846153846,
-        "Gandi SAS": 7.6923076923076925,
-        "GoDaddy.com, LLC": 7.6923076923076925,
-        "Hosting Concepts B.V. d/b/a Openprovider": 7.6923076923076925,
-        "Megazone(http://HOSTING.KR)": 23.076923076923077,
-        "URL Solutions, Inc.": 7.6923076923076925,
+        "Dotname Korea Corp(http://www.dotname.co.kr)": 4.0,
+        "Dynadot, LLC": 4.0,
+        "GMO Internet, Inc. d/b/a Onamae.com": 4.0,
+        "Gabia, Inc.": 4.0,
+        "Gabia, Inc.(http://www.gabia.co.kr)": 28.0,
+        "Gandi SAS": 4.0,
+        "GoDaddy.com, LLC": 4.0,
+        "Hosting Concepts B.V. d/b/a Openprovider": 4.0,
+        "Inames Co., Ltd.(http://www.inames.co.kr)": 8.0,
+        "MarkMonitor, Inc.": 4.0,
+        "Megazone(http://HOSTING.KR)": 16.0,
+        "Name.com, Inc.": 4.0,
+        "RU-CENTER-RU": 4.0,
+        "URL Solutions, Inc.": 8.0,
         "total": 100.0
     }
 }
