@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-17T15:34:59.229448",
-    "end_epoch": 1797521699.229448,
+    "end_datetime": "2026-12-18T15:34:52.448285",
+    "end_epoch": 1797608092.448285,
     "issue_link": "https://github.com/yous/YousList/issues/new",
     "link": "https://raw.githubusercontent.com/yous/YousList/master/hosts.txt",
     "name": "YousList",
