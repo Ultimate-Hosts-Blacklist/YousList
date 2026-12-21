@@ -1,22 +1,36 @@
 {
     "counter": {
+        "Dotname Korea Corp(http://www.dotname.co.kr)": 2,
+        "Dynadot, LLC": 2,
         "GMO Internet, Inc. d/b/a Onamae.com": 2,
-        "Gabia, Inc.(http://www.gabia.co.kr)": 10,
+        "Gabia, Inc.": 2,
+        "Gabia, Inc.(http://www.gabia.co.kr)": 14,
         "Gandi SAS": 2,
-        "GoDaddy.com, LLC": 2,
+        "GoDaddy.com, LLC": 4,
         "Hosting Concepts B.V. d/b/a Openprovider": 2,
-        "Megazone(http://HOSTING.KR)": 6,
-        "URL Solutions, Inc.": 2,
-        "total": 26
+        "Inames Co., Ltd.(http://www.inames.co.kr)": 4,
+        "MarkMonitor, Inc.": 2,
+        "Megazone(http://HOSTING.KR)": 12,
+        "Name.com, Inc.": 2,
+        "RU-CENTER-RU": 2,
+        "URL Solutions, Inc.": 4,
+        "total": 56
     },
     "percentage": {
-        "GMO Internet, Inc. d/b/a Onamae.com": 7.6923076923076925,
-        "Gabia, Inc.(http://www.gabia.co.kr)": 38.46153846153846,
-        "Gandi SAS": 7.6923076923076925,
-        "GoDaddy.com, LLC": 7.6923076923076925,
-        "Hosting Concepts B.V. d/b/a Openprovider": 7.6923076923076925,
-        "Megazone(http://HOSTING.KR)": 23.076923076923077,
-        "URL Solutions, Inc.": 7.6923076923076925,
+        "Dotname Korea Corp(http://www.dotname.co.kr)": 3.5714285714285716,
+        "Dynadot, LLC": 3.5714285714285716,
+        "GMO Internet, Inc. d/b/a Onamae.com": 3.5714285714285716,
+        "Gabia, Inc.": 3.5714285714285716,
+        "Gabia, Inc.(http://www.gabia.co.kr)": 25.0,
+        "Gandi SAS": 3.5714285714285716,
+        "GoDaddy.com, LLC": 7.142857142857143,
+        "Hosting Concepts B.V. d/b/a Openprovider": 3.5714285714285716,
+        "Inames Co., Ltd.(http://www.inames.co.kr)": 7.142857142857143,
+        "MarkMonitor, Inc.": 3.5714285714285716,
+        "Megazone(http://HOSTING.KR)": 21.428571428571427,
+        "Name.com, Inc.": 3.5714285714285716,
+        "RU-CENTER-RU": 3.5714285714285716,
+        "URL Solutions, Inc.": 7.142857142857143,
         "total": 100.0
     }
 }
