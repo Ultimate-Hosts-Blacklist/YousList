@@ -1,18 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-ads1.playforum.net,AVAILABILITY,domains.list,2026-12-23 14:49:44.773256+00:00
-adr.realclick.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:45.424961+00:00
-ads3.adinc.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:46.740313+00:00
-ads.ad7942.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:47.554961+00:00
-ads.adjust-net.jp,AVAILABILITY,domains.list,2026-12-23 14:49:48.403686+00:00
-b.a2gw.com,AVAILABILITY,domains.list,2026-12-23 14:49:48.651056+00:00
-plugin.adplex.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:49.953170+00:00
-ad.touchwise.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:51.402304+00:00
-web-sdk.shallweadcorp.com,AVAILABILITY,domains.list,2026-12-23 14:49:51.721537+00:00
-mrelko.com,AVAILABILITY,domains.list,2026-12-23 14:49:51.963492+00:00
-realdsp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:52.226825+00:00
-ssp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-23 14:49:52.640076+00:00
-ad.api.stax.kr,AVAILABILITY,domains.list,2026-12-23 14:49:53.206616+00:00
-mycdn.co,AVAILABILITY,domains.list,2026-12-23 14:49:53.776900+00:00
 vast.revcontent.com,AVAILABILITY,domains.list,2026-12-26 13:23:26.252004+00:00
 as.dc.impact-ad.jp,AVAILABILITY,domains.list,2026-12-26 13:23:26.480843+00:00
 scripts.chitika.net,AVAILABILITY,domains.list,2026-12-26 13:23:36.756147+00:00
@@ -268,3 +254,17 @@ cdn.connatix.com,AVAILABILITY,domains.list,2026-12-26 13:29:09.255877+00:00
 sndkorea.nowcdn.co.kr,AVAILABILITY,domains.list,2026-12-26 13:29:17.493174+00:00
 tracker.nodojs.nl,AVAILABILITY,domains.list,2026-12-26 13:29:17.646498+00:00
 adpingpong.co.kr,AVAILABILITY,domains.list,2026-12-26 13:29:19.210547+00:00
+ads1.playforum.net,AVAILABILITY,domains.list,2026-12-26 13:30:43.695046+00:00
+adr.realclick.co.kr,AVAILABILITY,domains.list,2026-12-26 13:30:45.553260+00:00
+ads3.adinc.co.kr,AVAILABILITY,domains.list,2026-12-26 13:30:49.054665+00:00
+ads.ad7942.co.kr,AVAILABILITY,domains.list,2026-12-26 13:30:51.167885+00:00
+ads.adjust-net.jp,AVAILABILITY,domains.list,2026-12-26 13:30:51.839012+00:00
+b.a2gw.com,AVAILABILITY,domains.list,2026-12-26 13:30:52.171290+00:00
+plugin.adplex.co.kr,AVAILABILITY,domains.list,2026-12-26 13:30:54.432630+00:00
+ad.touchwise.co.kr,AVAILABILITY,domains.list,2026-12-26 13:30:57.645708+00:00
+web-sdk.shallweadcorp.com,AVAILABILITY,domains.list,2026-12-26 13:30:58.023701+00:00
+mrelko.com,AVAILABILITY,domains.list,2026-12-26 13:30:58.330955+00:00
+realdsp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-26 13:30:59.945483+00:00
+ssp.realclick.co.kr,AVAILABILITY,domains.list,2026-12-26 13:31:00.840104+00:00
+ad.api.stax.kr,AVAILABILITY,domains.list,2026-12-26 13:31:02.321938+00:00
+mycdn.co,AVAILABILITY,domains.list,2026-12-26 13:31:02.963874+00:00
