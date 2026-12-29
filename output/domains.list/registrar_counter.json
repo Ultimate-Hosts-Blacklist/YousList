@@ -1,22 +1,38 @@
 {
     "counter": {
+        "Amazon Registrar, Inc.": 2,
+        "Dotname Korea Corp(http://www.dotname.co.kr)": 2,
+        "Dynadot, LLC": 2,
         "GMO Internet, Inc. d/b/a Onamae.com": 2,
-        "Gabia, Inc.(http://www.gabia.co.kr)": 10,
+        "Gabia, Inc.": 2,
+        "Gabia, Inc.(http://www.gabia.co.kr)": 16,
         "Gandi SAS": 2,
-        "GoDaddy.com, LLC": 2,
+        "GoDaddy.com, LLC": 4,
         "Hosting Concepts B.V. d/b/a Openprovider": 2,
-        "Megazone(http://HOSTING.KR)": 8,
-        "URL Solutions, Inc.": 2,
-        "total": 28
+        "Inames Co., Ltd.(http://www.inames.co.kr)": 4,
+        "MarkMonitor, Inc.": 2,
+        "Megazone(http://HOSTING.KR)": 14,
+        "Name.com, Inc.": 2,
+        "RU-CENTER-RU": 2,
+        "URL Solutions, Inc.": 4,
+        "total": 62
     },
     "percentage": {
-        "GMO Internet, Inc. d/b/a Onamae.com": 7.142857142857143,
-        "Gabia, Inc.(http://www.gabia.co.kr)": 35.714285714285715,
-        "Gandi SAS": 7.142857142857143,
-        "GoDaddy.com, LLC": 7.142857142857143,
-        "Hosting Concepts B.V. d/b/a Openprovider": 7.142857142857143,
-        "Megazone(http://HOSTING.KR)": 28.571428571428573,
-        "URL Solutions, Inc.": 7.142857142857143,
-        "total": 100.0
+        "Amazon Registrar, Inc.": 3.225806451612903,
+        "Dotname Korea Corp(http://www.dotname.co.kr)": 3.225806451612903,
+        "Dynadot, LLC": 3.225806451612903,
+        "GMO Internet, Inc. d/b/a Onamae.com": 3.225806451612903,
+        "Gabia, Inc.": 3.225806451612903,
+        "Gabia, Inc.(http://www.gabia.co.kr)": 25.806451612903224,
+        "Gandi SAS": 3.225806451612903,
+        "GoDaddy.com, LLC": 6.451612903225806,
+        "Hosting Concepts B.V. d/b/a Openprovider": 3.225806451612903,
+        "Inames Co., Ltd.(http://www.inames.co.kr)": 6.451612903225806,
+        "MarkMonitor, Inc.": 3.225806451612903,
+        "Megazone(http://HOSTING.KR)": 22.580645161290324,
+        "Name.com, Inc.": 3.225806451612903,
+        "RU-CENTER-RU": 3.225806451612903,
+        "URL Solutions, Inc.": 6.451612903225806,
+        "total": 99.99999999999999
     }
 }
